@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Kurt Andrei Taningco 👋</h1>
 <p align="center">
   <b>8+ yrs Graphic Designer · Software QA · CS Graduate @ Mapúa University</b><br/>
-  📍 Navotas, Metro Manila, Philippines
+  📍 Sta. Mesa, Metro Manila, Philippines
 </p>
 
 <p align="center">
