@@ -1,6 +1,7 @@
 <h1 align="center">Hi, I'm Kurt Andrei Taningco 👋</h1>
 <p align="center">
-  <b>8+ yrs Graphic Designer · Software QA · CS Graduate @ Mapúa University</b><br/>
+  <b>AI Transformation Lead @ Singles Events Manila Matchmaking</b><br/>
+  8+ yrs Graphic Designer · Software QA · CS Graduate @ Mapúa University<br/>
   📍 Sta. Mesa, Metro Manila, Philippines
 </p>
 
@@ -16,6 +17,16 @@
 I started graphic and web design when I was 12. Since then I've built a portfolio of websites, logos, videos, infographics, magazine layouts, t-shirts and more, through freelance, academic and personal projects.
 
 Today I work where **design, quality and code** meet. I craft brand identities and visual content, test software so it ships right, and build web apps and automation tools. If you want your business or brand to stand out, I'd love to help shape the identity you want your audience to see.
+
+### 🤖 What I'm working on now
+
+As **AI Transformation Lead**, I get the company ready for AI and build it into the social media team's daily work.
+
+- 🏗️ **AI content studio on Claude Code:** an AI Strategist that plans ideas, plus an editing team of agents (story editor, finisher, QC checker, results analyst) that turns raw footage into finished, on-brand reels
+- ⚡ **Benchmarked shorts engine:** podcast shorts went from ~63 min to ~7–8 min each (about 8× faster), measured on every run
+- 🎬 **Video tooling (Python + FFmpeg + MediaPipe + Whisper):** titles behind the subject, branded captions, translated subtitles, keyed transitions, music ducking, voice disguise for privacy
+- 🤝 **AI adoption across the team:** custom Claude skills, projects and step-by-step guides for writers, strategists and social media managers
+- 🔬 **Research:** new AI methods for video production and social media management, turned into working systems
 
 ### 💼 What I do
 
@@ -38,12 +49,17 @@ Today I work where **design, quality and code** meet. I craft brand identities a
 ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=flat-square&logo=davinciresolve&logoColor=white)
 ![CapCut](https://img.shields.io/badge/CapCut-000000?style=flat-square)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
+![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square)
 ![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=flat-square&logo=google&logoColor=white)
 
 ### 🚀 Experience highlights
 
 | Role | Where | When |
 |---|---|---|
+| **AI Transformation Lead** | Singles Events Manila Matchmaking | Dec 2026 – present |
 | Part-time Creative Content Producer · Events Videographer & Editor | Singles Events Manila Matchmaking | 2025 – present |
 | Software Quality Assurance Intern | East West Banking Corporation | May – Aug 2026 |
 | Freelance QA Tester | Tester Work | 2021 – 2026 |
